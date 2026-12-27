@@ -3,6 +3,13 @@
 ### Ride the Winds. Carry the Light. Celebrate the Solstice.
 
 > *A journey through frozen valleys, glowing auroras, harvest lights, and the magic of seasonal renewal.*
+> 
+> <p align="center">
+  <img src="https://img.shields.io/badge/AI--Powered-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Featherless-AI-FFB347?style=for-the-badge" />
+</p>
 
 🔗 **Live Demo:** [Play Solstice Gust](https://ais-pre-ircrsy3vjj4s7r32vqk2x5-993705814891.asia-east1.run.app)
 
