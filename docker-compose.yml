@@ -1,0 +1,10 @@
+services:
+  solstice-gust:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: solstice-gust:latest
+    container_name: solstice-gust
+    ports:
+      - "8080:80"
+    restart: unless-stopped

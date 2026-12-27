@@ -1,0 +1,6 @@
+{
+  "name": "Solstice Gust",
+  "description": "An original winter harvest festival lantern and wind runner rendered 100% procedurally on HTML5 Canvas with aurora skies, toran gates, wind-stream surfing, and synthesized Web Audio chimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
